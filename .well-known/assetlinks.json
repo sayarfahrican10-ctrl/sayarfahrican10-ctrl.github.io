@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.mrarelstudio.deepveintycoon",
-    "sha256_cert_fingerprints": ["BA:C2:31:31:AE:F9:CE:80:43:17:B0:4C:9D:22:0B:06:B3:36:9B:D4:16:05:4F:46:5C:98:51:F5:AD:C3:10:C3"]
+    "sha256_cert_fingerprints": [
+      "BA:C2:31:31:AE:F9:CE:80:43:17:B0:4C:9D:22:0B:06:B3:36:9B:D4:16:05:4F:46:5C:98:51:F5:AD:C3:10:C3",
+      "76:C9:80:FA:E9:AC:1F:B4:E4:E8:CC:4E:2B:E6:D7:4F:FE:0F:9A:54:93:DE:1D:43:70:FE:37:88:21:CE:BE:B8"
+    ]
   }
 }]
