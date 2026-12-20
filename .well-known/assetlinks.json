@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mrarelstudio.deepveintycoon",
+    "sha256_cert_fingerprints": ["BA:C2:31:31:AE:F9:CE:80:43:17:B0:4C:9D:22:0B:06:B3:36:9B:D4:16:05:4F:46:5C:98:51:F5:AD:C3:10:C3"]
+  }
+}]
